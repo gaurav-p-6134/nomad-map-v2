@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d6ee6a1538f5a95ced6cbb3efc8008bf {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d6ee6a1538f5a95ced6cbb3efc8008bf" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d6ee6a1538f5a95ced6cbb3efc8008bf = L.map(
+                "map_d6ee6a1538f5a95ced6cbb3efc8008bf",
+                {
+                    center: [31.5, 77.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_df767fcbf0a9edb8a7095c2134c39e77 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_df767fcbf0a9edb8a7095c2134c39e77.addTo(map_d6ee6a1538f5a95ced6cbb3efc8008bf);
+        
+    
+            var marker_364b6efad9a2868480cdba3c74c9d779 = L.marker(
+                [32.2514, 76.3286],
+                {
+}
+            ).addTo(map_d6ee6a1538f5a95ced6cbb3efc8008bf);
+        
+    
+            var icon_7b3afa74445440a0a1950006b0e1669e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f68c6d3709a5968ee35f0c832cd917b9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f5d2863a230eaa660c78441425ef319d = $(`<div id="html_f5d2863a230eaa660c78441425ef319d" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; min-width: 200px; color: #333;">         <h4 style="margin-bottom: 5px; color: #000;">Dharamkot, HP</h4>         <hr style="margin: 5px 0;">         <p style="margin: 4px 0;"><b>Tech Score:</b> 8.5/10</p>         <p style="margin: 4px 0;"><b>Power Backup:</b> High</p>         <p style="margin: 4px 0;"><b>Valley Sun Entry:</b> 08:15 AM</p>     </div>     </div>`)[0];
+                popup_f68c6d3709a5968ee35f0c832cd917b9.setContent(html_f5d2863a230eaa660c78441425ef319d);
+            
+        
+
+        marker_364b6efad9a2868480cdba3c74c9d779.bindPopup(popup_f68c6d3709a5968ee35f0c832cd917b9)
+        ;
+
+        
+    
+    
+            marker_364b6efad9a2868480cdba3c74c9d779.bindTooltip(
+                `<div>
+                     Click for Dharamkot stats
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_364b6efad9a2868480cdba3c74c9d779.setIcon(icon_7b3afa74445440a0a1950006b0e1669e);
+            
+    
+            var marker_163ff0dedd65bf9a9552bb3672224618 = L.marker(
+                [32.253, 77.1748],
+                {
+}
+            ).addTo(map_d6ee6a1538f5a95ced6cbb3efc8008bf);
+        
+    
+            var icon_e1c07a2ddf1589d79f67ef6f91b156a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ee30e0397bd9777d37d517e0a40009e8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_157ded1a1014bd5a67268cc2301ca9d8 = $(`<div id="html_157ded1a1014bd5a67268cc2301ca9d8" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; min-width: 200px; color: #333;">         <h4 style="margin-bottom: 5px; color: #000;">Old Manali, HP</h4>         <hr style="margin: 5px 0;">         <p style="margin: 4px 0;"><b>Tech Score:</b> 6.0/10</p>         <p style="margin: 4px 0;"><b>Power Backup:</b> Medium</p>         <p style="margin: 4px 0;"><b>Valley Sun Entry:</b> 08:45 AM</p>     </div>     </div>`)[0];
+                popup_ee30e0397bd9777d37d517e0a40009e8.setContent(html_157ded1a1014bd5a67268cc2301ca9d8);
+            
+        
+
+        marker_163ff0dedd65bf9a9552bb3672224618.bindPopup(popup_ee30e0397bd9777d37d517e0a40009e8)
+        ;
+
+        
+    
+    
+            marker_163ff0dedd65bf9a9552bb3672224618.bindTooltip(
+                `<div>
+                     Click for Old Manali stats
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_163ff0dedd65bf9a9552bb3672224618.setIcon(icon_e1c07a2ddf1589d79f67ef6f91b156a5);
+            
+    
+            var marker_139afcf5453024ee86c258bd0e368eb6 = L.marker(
+                [32.0465, 76.7135],
+                {
+}
+            ).addTo(map_d6ee6a1538f5a95ced6cbb3efc8008bf);
+        
+    
+            var icon_b91d5de2f2c13b91d29e4b397f8ac42e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8936d00c1db42e811f1a1fc49e9a7959 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ac0307d7ff387469d956dd54fd4eab1e = $(`<div id="html_ac0307d7ff387469d956dd54fd4eab1e" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; min-width: 200px; color: #333;">         <h4 style="margin-bottom: 5px; color: #000;">Bir, HP</h4>         <hr style="margin: 5px 0;">         <p style="margin: 4px 0;"><b>Tech Score:</b> 9.0/10</p>         <p style="margin: 4px 0;"><b>Power Backup:</b> High</p>         <p style="margin: 4px 0;"><b>Valley Sun Entry:</b> 07:30 AM</p>     </div>     </div>`)[0];
+                popup_8936d00c1db42e811f1a1fc49e9a7959.setContent(html_ac0307d7ff387469d956dd54fd4eab1e);
+            
+        
+
+        marker_139afcf5453024ee86c258bd0e368eb6.bindPopup(popup_8936d00c1db42e811f1a1fc49e9a7959)
+        ;
+
+        
+    
+    
+            marker_139afcf5453024ee86c258bd0e368eb6.bindTooltip(
+                `<div>
+                     Click for Bir stats
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_139afcf5453024ee86c258bd0e368eb6.setIcon(icon_b91d5de2f2c13b91d29e4b397f8ac42e);
+            
+    
+            var marker_0713ca390c3bf1e21eac00d55caf5309 = L.marker(
+                [30.4626, 78.0934],
+                {
+}
+            ).addTo(map_d6ee6a1538f5a95ced6cbb3efc8008bf);
+        
+    
+            var icon_05988833473e9115fc234d71a7cf6525 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_db84e3b7d3ab8d91c237850c23aa7749 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f32dcb1f8003410c39c632d33594ce61 = $(`<div id="html_f32dcb1f8003410c39c632d33594ce61" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; min-width: 200px; color: #333;">         <h4 style="margin-bottom: 5px; color: #000;">Landour, UK</h4>         <hr style="margin: 5px 0;">         <p style="margin: 4px 0;"><b>Tech Score:</b> 7.5/10</p>         <p style="margin: 4px 0;"><b>Power Backup:</b> Low</p>         <p style="margin: 4px 0;"><b>Valley Sun Entry:</b> 06:50 AM</p>     </div>     </div>`)[0];
+                popup_db84e3b7d3ab8d91c237850c23aa7749.setContent(html_f32dcb1f8003410c39c632d33594ce61);
+            
+        
+
+        marker_0713ca390c3bf1e21eac00d55caf5309.bindPopup(popup_db84e3b7d3ab8d91c237850c23aa7749)
+        ;
+
+        
+    
+    
+            marker_0713ca390c3bf1e21eac00d55caf5309.bindTooltip(
+                `<div>
+                     Click for Landour stats
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0713ca390c3bf1e21eac00d55caf5309.setIcon(icon_05988833473e9115fc234d71a7cf6525);
+            
+    
+            var marker_67c7bd0891b73023b92ed5c636588735 = L.marker(
+                [30.1299, 78.3242],
+                {
+}
+            ).addTo(map_d6ee6a1538f5a95ced6cbb3efc8008bf);
+        
+    
+            var icon_ee603c9f5cb4ef647bb87d90f8977d0d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_db0f9c75d85c425da77b480b85b82cd5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b9383b758356405d185b4c86c4440304 = $(`<div id="html_b9383b758356405d185b4c86c4440304" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial, sans-serif; min-width: 200px; color: #333;">         <h4 style="margin-bottom: 5px; color: #000;">Tapovan, UK</h4>         <hr style="margin: 5px 0;">         <p style="margin: 4px 0;"><b>Tech Score:</b> 8.0/10</p>         <p style="margin: 4px 0;"><b>Power Backup:</b> High</p>         <p style="margin: 4px 0;"><b>Valley Sun Entry:</b> 07:45 AM</p>     </div>     </div>`)[0];
+                popup_db0f9c75d85c425da77b480b85b82cd5.setContent(html_b9383b758356405d185b4c86c4440304);
+            
+        
+
+        marker_67c7bd0891b73023b92ed5c636588735.bindPopup(popup_db0f9c75d85c425da77b480b85b82cd5)
+        ;
+
+        
+    
+    
+            marker_67c7bd0891b73023b92ed5c636588735.bindTooltip(
+                `<div>
+                     Click for Tapovan stats
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_67c7bd0891b73023b92ed5c636588735.setIcon(icon_ee603c9f5cb4ef647bb87d90f8977d0d);
+            
+</script>
+</html>
